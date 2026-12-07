@@ -181,6 +181,7 @@ ng generate @ng-zen/cli:layouts --layouts dashboard --stories
 | **Avatar**  | User profile images and initials | Image fallback, size variants, rounded styles                                  |
 | **Badge**   | Status indicators and labels     | 6 variants, icons support, focus-visible ring                                  |
 | **Card**    | Content container                | Multi-slot projection (header, title, subtitle, footer), CSS custom properties |
+| **Details** | Disclosure widget                | Native `<details>` semantics, animated expand/collapse, custom hint templates  |
 | **Divider** | Visual separators                | Horizontal/vertical, with labels, custom thickness                             |
 | **Icon**    | SVG icon system                  | Built to support any SVG icon library. Size variants, colors                   |
 

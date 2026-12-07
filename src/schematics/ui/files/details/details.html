@@ -1,0 +1,34 @@
+<details
+  #details
+  class="zen-details"
+  [attr.data-closing]="isClosing() ? '' : null"
+  [attr.name]="name() || null"
+  [open]="open()"
+  (toggle)="onToggle($event)"
+>
+  <summary class="zen-details-summary" (click)="onSummaryClick($event)">
+    <div class="zen-details-header">
+      <ng-content select="[details-header]">
+        @if (header()) {
+          <span>{{ header() }}</span>
+        }
+      </ng-content>
+    </div>
+
+    <div class="zen-details-hint">
+      @if (effectiveHintTemplate(); as tmpl) {
+        <ng-container
+          *ngTemplateOutlet="tmpl; context: { $implicit: isOpenVisual(), open: isOpenVisual(), toggle: toggle }"
+        />
+      } @else {
+        <span>{{ isOpenVisual() ? hide() : show() }}</span>
+      }
+    </div>
+  </summary>
+
+  <div #wrapper class="zen-details-wrapper" (animationend)="onAnimationEnd($event)">
+    <div class="zen-details-body">
+      <ng-content />
+    </div>
+  </div>
+</details>
