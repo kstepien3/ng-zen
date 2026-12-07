@@ -14,6 +14,7 @@ export type UiType =
   | 'button'
   | 'card'
   | 'checkbox'
+  | 'details'
   | 'dialog'
   | 'divider'
   | 'dot'
